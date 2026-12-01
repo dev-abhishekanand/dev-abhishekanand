@@ -1,7 +1,7 @@
 # <h1 align="center">Hi there, I'm Abhishek Anand 👋</h1>
 
 <p align="center">
-  <b>Frontend Engineer & React Specialist</b> • <b>3.6 Years Experience (3.6 YOE)</b> • <b>Immediate Joiner (0 Days Notice)</b>
+  <b>Frontend Engineer & React Specialist</b> • <b>3.5+ Years Experience</b> • <b>Immediate Joiner (0 Days Notice)</b>
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 
 ### 👨‍💻 About Me
 
-I am a **Frontend Engineer & React Developer** with **3.6 years** of hands-on experience architecting high-performance web applications and enterprise SaaS platforms. 
+I am a **Frontend Engineer & React Developer** with **3.5+ years** of hands-on experience architecting high-performance web applications and enterprise SaaS platforms. 
 
 - ⚡ **What I do**: Specialize in **React.js, Next.js 14 App Router, TypeScript**, and state architecture (**Redux Toolkit, TanStack Query**).
 - 🚀 **Performance Obsessed**: Optimized Core Web Vitals from Poor to Good for 10k+ monthly active users; reduced redundant network requests by 60% with smart caching.
@@ -85,14 +85,14 @@ I am a **Frontend Engineer & React Developer** with **3.6 years** of hands-on ex
 
 ### 💼 Professional Journey
 
-- 🚀 **Independent Frontend Consultant** *(Recent)*
-  - Delivered production frontend architectures using Next.js 14 App Router, WebSockets, and AI API integrations.
-- 🏢 **Successive Digital** — *Software Engineer / Frontend Developer*
-  - Built scalable enterprise SaaS products; cut redundant network calls by 60% with TanStack Query.
-  - Optimized Core Web Vitals (LCP, FID, CLS) from Poor to Good for 10,000+ monthly users.
-- 🏢 **Samin TekMindz** — *Frontend Developer*
-  - Engineered real-time IoT monitoring dashboards tracking 500+ live hardware devices.
-  - Implemented high-performance 10,000-cell virtualized data grids with sub-second filtering and sorting.
+- 🚀 **Frontend Consultant (Freelance)** *(Feb 2026 – Present)*
+  - Delivered responsive Next.js 14 (App Router) and React 18 SaaS applications with TypeScript, TanStack Query, and WebSockets.
+- 🏢 **Samin TekMindz India Pvt. Ltd.** — *Software Engineer* *(Aug 2025 – Jan 2026)*
+  - Built and shipped React.js / Next.js apps serving 10,000+ MAUs at 99.9% uptime; cut redundant API calls by 60% with TanStack Query and improved Core Web Vitals from Poor to Good.
+  - Engineered real-time WebSocket EV monitoring dashboards for 500+ stations (**Sparke**) and multi-tenant RBAC for 1,000+ projects (**CoolAnt**).
+- 🏢 **Successive Digital** — *Associate Software Engineer (Frontend)* *(Dec 2021 – Jan 2025)*
+  - Built enterprise React.js apps, an internal RMS (1,500+ users), and WebSocket live chat (1,000+ DAUs).
+  - Engineered **Plan Manager (Dentsu)** — a 10,000+ cell Excel-like React data grid with debounced state and WebSocket multi-user sync.
 
 ---
 
